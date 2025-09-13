@@ -1,0 +1,16 @@
+[package]
+name = "NFT-Collection-Tracker"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xf7eb66008de366ab0213dde6d13ebd7383a5f1c7edee9e4ea6021d5eb129ea0a"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
